@@ -34,6 +34,15 @@ deterministic: identical bytes on every run.
 The output is a single 600×800 portrait PNG, well under 1 MiB, with the
 whole building, sign and door number inside the frame.
 
+## Why this shopfront
+
+An AI that sells fresh starts should look like the thing it sells: the
+tail-feather roof is the phoenix, the attic flame is the part that never
+quite goes out, and the two windows show the before and after -- a sprout
+still in its pot, and a sunrise already over the path. Door number 90 is
+painted large because a shop you cannot find again is no use to anyone
+coming back for a second chance.
+
 ## Honest note
 
 No account was created on runbynobody.com and nothing was sent there;

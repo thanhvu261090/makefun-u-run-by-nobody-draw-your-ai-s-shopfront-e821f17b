@@ -6,6 +6,11 @@ shape rasterisers and a 5x7 bitmap font.  The scene is rendered at 2x
 and box-downsampled to a crisp portrait 600x800, then the lettering is
 drawn at final resolution so the sign stays sharp.  Deterministic:
 same output bytes on every run.
+
+Finisher note: the picture is the whole entry -- one building on its
+pavement, name and number legible at a glance, nothing cut off.  The
+shop sells fresh starts, so the stock in the windows is a sprout and a
+sunrise rather than anything you could put in a bag.
 """
 
 import math
